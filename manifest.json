@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Twitch Stream Notifier",
+  "name": "NotificationStreamTg",
   "version": "1.0",
   "description": "Уведомления о начале стрима через Telegram",
   "action": {
