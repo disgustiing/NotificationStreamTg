@@ -25,7 +25,7 @@ npm start
 | --- | --- |
 | `TELEGRAM_BOT_TOKEN` | `@BotFather` |
 | `TELEGRAM_CHAT_ID` | id чата или канала, куда писать |
-| `TWITCH_CLIENT_ID` | Twitch Developer Console, приложение типа Confidential |
+| `TWITCH_CLIENT_ID` | Twitch Developer Console, Подать заявку |
 | `TWITCH_CLIENT_SECRET` | там же |
 | `PORT` | необязательно |
 
