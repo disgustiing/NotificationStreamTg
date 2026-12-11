@@ -3,7 +3,7 @@ const status = document.getElementById("status");
 const saveBtn = document.getElementById("save");
 
 // загрузка при открытии popup
-browser.storage.local.get("streamers").then(data => {
+chrome.storage.local.get("streamers").then(data => {
   if (data.streamers) {
     textarea.value = data.streamers.join(", ");
   }
@@ -15,9 +15,9 @@ saveBtn.addEventListener("click", () => {
     .map(s => s.trim())
     .filter(s => s.length > 0);
 
-  browser.storage.local.set({ streamers });
+  chrome.storage.local.set({ streamers });
 
-  status.textContent = "Сохранено ✔";
+  status.textContent = "Сохранено";
 
   // 👇 сюда позже добавим fetch на сервер
   console.log("Стримеры:", streamers);

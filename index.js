@@ -143,7 +143,7 @@ app.listen(PORT, async () => {
   console.log(`🚀 Server started on port ${PORT}`);
 
   await getTwitchToken();
-  await sendTelegram("🤖 Twitch бот запущен");
+  await sendTelegram("Twitch бот запущен");
 
   checkStreamers();
 });
